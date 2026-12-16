@@ -1,0 +1,17 @@
+# Build outputs, local validation environments and downloaded dependencies.
+/build/
+
+# Interpreter/editor caches; keep source, reports and tested dist artifacts.
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db
+*.untrimmed
+*.tmp
+
+/openwrt/
+/packaging/
+/dist/
+/tests/
+/analysis/
