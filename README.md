@@ -14,12 +14,7 @@
 
 ## 安装
 
-支持 **OpenWrt 24 / ImmortalWrt 24**，当前提供以下 MIPS 安装包：
-
-| 架构 | 安装包 |
-|---|---|
-| 小端 `mipsel_24kc` | [单 IPK](dist/openwrt24/uu-wol_0.2.0-4_mipsel_24kc.ipk) |
-| 大端 `mips_24kc` | [单 IPK](dist/openwrt24/uu-wol_0.2.0-4_mips_24kc.ipk) |
+支持 **OpenWrt 24 / ImmortalWrt 24**
 
 ```sh
 opkg install /tmp/uu-wol_0.2.0-4_mipsel_24kc.ipk
